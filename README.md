@@ -34,7 +34,7 @@ will share 2021 one designs next time below these which I also downlaoded from c
 
 <img width="4096" height="4096" alt="IDEOGRAM (46)" src="https://github.com/user-attachments/assets/bfa9d6b3-acb7-4f52-886a-66981d665b52" />
 
-### Kitty Kitty Forget the latte for a while it's summer.
+### Sweety Forget that word, the latte for a while it's summer.
 
 
 ## Anchor Shark
