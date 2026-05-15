@@ -1,5 +1,5 @@
 
-I was looking for a shark design 😜 to give it to you....then saw this one I decided to get this immediately they were offering 10 designs free on trial I decided to get 7-8 for you...
+I was looking for a shark design to give it to you....then saw this one I decided to get this immediately they were offering 10 designs free on trial I decided to get 7-8 for you...
 will share 2021 one designs next time below these which I also downlaoded from creative fabrica.
 # ENJOY THEM....... 2026 one downloaded on saturday 9 may 
 
